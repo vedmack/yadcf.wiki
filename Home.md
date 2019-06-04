@@ -1,6 +1,6 @@
 Welcome to the yadcf wiki!
 
-* stable version of yadcf can be found on the root folder of the ropsitory
+* stable version of yadcf can be found on the root folder of the repository
 
 * [src](https://github.com/vedmack/yadcf/tree/master/src) folder contains the most recent version of yadcf (usually some beta), when working on a PR always make sure to work on the [src](https://github.com/vedmack/yadcf/tree/master/src) version of yadcf
 
